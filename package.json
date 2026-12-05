@@ -1,0 +1,1 @@
+{"description":"Planet Earth v2.0 Patch Notes — one changelog line: a fix, a regression, a known issue.","engines":{"node":">=22"},"name":"planet-earth-v2-patch-notes","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}

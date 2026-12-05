@@ -1,0 +1,1 @@
+Fixed: jet lag now clears overnight. Regression: daylight saving still deletes an hour in spring. Known issue: one sock per wash still vanishes; workaround: buy identical pairs.
